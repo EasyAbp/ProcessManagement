@@ -108,6 +108,31 @@ An ABP module that helps define and track business processes.
 
    ![Actions2](/docs/images/actions2.jpg)
 
+## Delete Old Processes
+
+Processes are kept forever by default. To delete the old completed ones, set a retention period in the application that should run the cleanup:
+
+```csharp
+Configure<ProcessManagementOptions>(options =>
+{
+    options.CompletedProcessRetentionPeriod = TimeSpan.FromDays(180);
+});
+```
+
+A background worker then runs about one minute after the application starts, and once a day after that. It cleans the host database and the databases of all tenants:
+
+* A process is completed when it is in a final state, which is a state that is not the father of another state. The states `Failed` and `Succeeded` above are final. `StateUpdateTime` is the completion time.
+* A process is never deleted while its state flag is `Running` or `Question`, or if the application has no definition for it. So the application that runs the cleanup must have all the process definitions.
+* The state histories and the notifications of the process are deleted as well.
+* **The rows are permanently deleted**, not soft-deleted, and no entity events are published for them.
+* A zero or negative period throws an exception when the application starts.
+
+Notes:
+
+* If you run more than one instance, configure a [distributed lock provider](https://abp.io/docs/latest/framework/infrastructure/distributed-locking). The default one works only within a single process.
+* The worker does not run if `AbpBackgroundWorkerOptions.IsEnabled` is `false`. With the Hangfire or Quartz integration, the scheduler decides when the daily run starts.
+* The cleanup needs the EF Core integration, since the MongoDB package does not implement the repositories yet.
+
 ## Road map
 
 - [x] Use websocket to update notifications. [#30](https://github.com/EasyAbp/ProcessManagement/issues/30)

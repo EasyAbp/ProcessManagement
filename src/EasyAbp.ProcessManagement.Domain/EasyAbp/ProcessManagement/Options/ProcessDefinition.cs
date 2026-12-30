@@ -28,6 +28,14 @@ public class ProcessDefinition
         return StateDefinitions[currentStateName].ChildrenStateNames.ToList();
     }
 
+    /// <summary>
+    /// Names of the states without a child state. A process that has reached one of them cannot change its state any more.
+    /// </summary>
+    public List<string> GetFinalStateNames()
+    {
+        return StateDefinitions.Values.Where(x => x.ChildrenStateNames.Count == 0).Select(x => x.Name).ToList();
+    }
+
     public ProcessStateDefinition GetState(string stateName)
     {
         Check.NotNullOrWhiteSpace(stateName, nameof(stateName));
