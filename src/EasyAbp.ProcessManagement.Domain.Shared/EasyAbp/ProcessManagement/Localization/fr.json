@@ -1,0 +1,30 @@
+{
+  "culture": "fr",
+  "texts": {
+    "Menu:Process": "Processus",
+    "Menu:ProcessManagement": "Gestion des processus",
+    "More": "Plus",
+    "Notifications": "Notifications",
+    "DismissAllNotifications": "Tout ignorer",
+    "NoNotification": "Aucune notification",
+    "Permission:Manage": "Gérer",
+    "Permission:Process": "Processus",
+    "Permission:ProcessManagement": "Gestion des processus",
+    "Process": "Processus",
+    "ProcessActionName": "Action",
+    "ProcessCorrelationId": "ID de corrélation",
+    "ProcessCreationTime": "Créé le",
+    "ProcessGroupKey": "Clé du groupe d'utilisateurs",
+    "ProcessProcessName": "Processus",
+    "ProcessStateName": "État",
+    "ProcessStateSummaryText": "Résumé",
+    "ProcessStateUpdateTime": "Mis à jour le",
+    "ProcessUserName": "Nom d'utilisateur",
+    "TableFilter": "Filtre du tableau",
+    "MoreProcesses": "Plus de processus →",
+    "Process:InstantNotification": "Notification",
+    "SureToDismissAll": "Les notifications ignorées ne peuvent pas être rétablies.",
+    "DismissAll": "Tout ignorer",
+    "DismissDisplayed": "Ignorer les notifications affichées"
+  }
+}
