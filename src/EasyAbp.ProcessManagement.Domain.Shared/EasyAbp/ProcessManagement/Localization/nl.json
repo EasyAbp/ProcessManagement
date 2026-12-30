@@ -1,0 +1,30 @@
+{
+  "culture": "nl",
+  "texts": {
+    "Menu:Process": "Proces",
+    "Menu:ProcessManagement": "Procesbeheer",
+    "More": "Meer",
+    "Notifications": "Meldingen",
+    "DismissAllNotifications": "Alles sluiten",
+    "NoNotification": "Geen meldingen",
+    "Permission:Manage": "Beheren",
+    "Permission:Process": "Proces",
+    "Permission:ProcessManagement": "Procesbeheer",
+    "Process": "Proces",
+    "ProcessActionName": "Actie",
+    "ProcessCorrelationId": "Correlatie-ID",
+    "ProcessCreationTime": "Aangemaakt",
+    "ProcessGroupKey": "Sleutel van gebruikersgroep",
+    "ProcessProcessName": "Proces",
+    "ProcessStateName": "Status",
+    "ProcessStateSummaryText": "Samenvatting",
+    "ProcessStateUpdateTime": "Bijgewerkt",
+    "ProcessUserName": "Gebruikersnaam",
+    "TableFilter": "Tabelfilter",
+    "MoreProcesses": "Meer processen →",
+    "Process:InstantNotification": "Melding",
+    "SureToDismissAll": "Gesloten meldingen kunnen niet worden teruggehaald.",
+    "DismissAll": "Alles sluiten",
+    "DismissDisplayed": "Getoonde meldingen sluiten"
+  }
+}
